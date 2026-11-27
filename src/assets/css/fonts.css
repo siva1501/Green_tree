@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'Flood Std';
+    src: url('../fonts/FloodStdRegular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}

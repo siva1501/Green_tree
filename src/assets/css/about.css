@@ -1,0 +1,155 @@
+/* About page, built from the XD design. Same palette and fonts as the home page. */
+:root {
+    --navy: #354463;
+    --mint: #C1F7D5;
+    --white: #FFFFFF;
+    --pad: 11%;
+    --flood: 'Flood Std', Helvetica, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Helvetica, Arial, sans-serif; color: var(--navy); line-height: 1.5; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* small label boxes: THE ISSUE, WHAT WE DO ... */
+.tab { display: inline-block; font-size: .7rem; letter-spacing: .56px; padding: 8px 20px; }
+.tab.navy { background: var(--navy); color: var(--white); }
+.tab.white { background: var(--white); color: var(--navy); }
+
+.button { display: inline-block; background: var(--mint); color: var(--navy); border: 0; border-radius: 100px; font: bold 1.13rem Helvetica, Arial, sans-serif; padding: 11px 24px; text-decoration: none; cursor: pointer; }
+.button.small { font-size: .88rem; padding: 8px 20px; }
+.button.dark { background: var(--navy); color: var(--white); }
+
+/* header */
+.header { background: var(--white); padding: 18px var(--pad); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.logo { font-weight: bold; font-size: 1.13rem; line-height: 1.2; text-decoration: none; }
+.nextlinks { display: flex; gap: 24px; font-size: .8rem; font-weight: 300; }
+.nextlinks a { text-decoration: none; }
+
+/* hero */
+.hero {
+    position: relative; z-index: 2; min-height: 320px;
+    padding: 32px var(--pad) 0;
+    background: linear-gradient(rgba(53,68,99,.25), rgba(53,68,99,.25)),
+        url('../images/about/annie-spratt-427339-unsplash@2x.png') center 30% / cover no-repeat;
+    display: flex; flex-direction: column; gap: 24px;
+}
+.hero-tag { width: 200px; }
+.issue-card { background: var(--white); padding: 24px; margin-bottom: -60px; position: relative; }
+.issue-card .tab { position: absolute; top: -17px; left: 15%; }
+.issue-card p { font-weight: bold; font-size: 1.25rem; line-height: 1.4; }
+
+/* what we do */
+.what-we-do { background: var(--navy); color: var(--white); padding: 110px var(--pad) 70px; }
+.what-we-do h2 { font-size: 1.75rem; line-height: 1.3; margin: 24px 0 56px; max-width: 24em; }
+.values { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 20px; }
+.values img { width: 40px; height: 40px; object-fit: contain; margin-bottom: 10px; }
+.values h3 { font-size: 1.13rem; margin-bottom: 6px; }
+.values p { font-size: .75rem; font-weight: 300; line-height: 1.5; }
+
+/* team */
+.team { padding: 70px var(--pad); }
+.team-intro { display: flex; flex-direction: column; gap: 16px; margin: 24px 0 40px; }
+.team-intro h2 { font-size: 1.75rem; line-height: 1.3; max-width: 11em; }
+.team-intro p { font-size: .9rem; font-weight: 300; max-width: 26em; }
+.team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
+.team-grid li { position: relative; }
+.team-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.team-grid p { background: var(--navy); color: var(--white); font-size: .7rem; padding: 8px 12px; margin: -26px -8px 0 24px; position: relative; }
+
+/* impact */
+.impact {
+    background-color: var(--navy);
+    background-image: url('../images/about/Impact%20Background@2x.png');
+    background-size: cover; background-position: center; background-blend-mode: multiply;
+    color: var(--white); text-align: center; padding: 70px var(--pad);
+    display: flex; flex-direction: column; align-items: center;
+}
+.impact h2 { font-size: 1.5rem; line-height: 1.4; max-width: 20em; margin: 20px 0 40px; }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 16px; width: 100%; }
+.stats li { font-size: 1.05rem; font-weight: bold; line-height: 1.3; }
+.stats strong { display: block; font-family: var(--flood); font-weight: normal; font-size: 2.6rem; line-height: 1.2; }
+
+/* look back */
+.look-back { background: var(--navy); color: var(--white); padding: 70px 0 70px var(--pad); }
+.look-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-right: var(--pad); margin-bottom: 48px; }
+.look-head h2 { font-family: var(--flood); font-weight: normal; font-size: 2rem; line-height: 1.3; max-width: 14em; }
+.arrow { flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--mint); border: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.arrow img { width: 20px; }
+.cards { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding-top: 18px; padding-bottom: 8px; scrollbar-width: none; }
+.cards::-webkit-scrollbar { display: none; }
+.card { flex: 0 0 min(82%, 440px); scroll-snap-align: start; position: relative; background: var(--white); color: var(--navy); }
+.card > img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.year { position: absolute; top: -18px; left: 15%; width: 120px; text-align: center; background: var(--white); color: var(--navy); font-size: .7rem; letter-spacing: .56px; padding: 8px 0; z-index: 1; }
+.card-body { padding: 28px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.card-body h3 { font-size: 1.13rem; line-height: 1.35; }
+.card-body p { font-size: .8rem; font-weight: 300; }
+
+/* subscribe */
+.subscribe { background: var(--mint); padding: 40px var(--pad); display: flex; flex-direction: column; gap: 20px; }
+.subscribe h2 { font-size: 1.13rem; line-height: 1.4; max-width: 22em; }
+.subscribe form { display: flex; gap: 12px; flex-wrap: wrap; flex: 1; }
+.subscribe input { flex: 1 1 200px; min-width: 0; border: 0; border-radius: 100px; padding: 10px 18px; font: .88rem Helvetica, Arial, sans-serif; color: var(--navy); }
+
+/* footer */
+footer { padding: 56px var(--pad); display: grid; grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+footer p { font-size: .69rem; letter-spacing: .44px; }
+footer hr { border: 0; border-top: 1px solid var(--navy); margin: 8px 0; }
+footer span, footer a { display: block; font-size: .75rem; font-weight: 300; line-height: 1.6; text-decoration: none; }
+footer .logo { grid-column: 1 / -1; }
+footer .hashtag { grid-column: 1 / -1; font-family: var(--flood); font-size: 2.2rem; line-height: 1.2; }
+
+/* tablet */
+@media (min-width: 600px) {
+    .hero { min-height: 380px; }
+    .what-we-do h2 { font-size: 2.1rem; }
+    .values { grid-template-columns: repeat(4, 1fr); }
+    .team-intro h2 { font-size: 2.1rem; }
+    .team-grid { grid-template-columns: repeat(3, 1fr); }
+    .impact h2 { font-size: 1.9rem; }
+    .stats { grid-template-columns: repeat(4, 1fr); }
+    .look-head h2 { font-size: 2.8rem; }
+    .subscribe { flex-direction: row; align-items: center; gap: 40px; }
+    .subscribe h2 { flex: 1; }
+    footer { grid-template-columns: repeat(4, 1fr); }
+    footer .logo { grid-column: auto; }
+    footer .hashtag { grid-column: 1 / -1; text-align: right; }
+}
+
+/* desktop */
+@media (min-width: 1123px) {
+    .header { flex-wrap: nowrap; }
+    .nextlinks { gap: 64px; }
+    .hero { min-height: 460px; flex-direction: row; justify-content: space-between; align-items: flex-start; padding-top: 70px; }
+    .hero-tag { width: 300px; }
+    .issue-card { width: 46%; max-width: 560px; padding: 44px 40px; margin-bottom: -110px; margin-top: 20px; }
+    .issue-card p { font-size: 1.5rem; }
+    .what-we-do { padding-top: 170px; }
+    .what-we-do h2 { font-size: 2.6rem; max-width: 22em; }
+    .values h3 { font-size: 1.4rem; }
+    .values p { font-size: .8rem; }
+    .team-intro { flex-direction: row; justify-content: space-between; align-items: flex-end; }
+    .team-intro p { max-width: 24em; }
+    .team-grid { gap: 40px 28px; }
+    .team-grid p { font-size: .8rem; }
+    .impact h2 { font-size: 2.3rem; }
+    .stats li { font-size: 1.3rem; }
+    .stats strong { font-size: 4rem; }
+    .look-head h2 { font-size: 3.6rem; }
+    .arrow { width: 56px; height: 56px; }
+    .card { flex-basis: 440px; }
+    .card-body h3 { font-size: 1.4rem; }
+    .card-body p { font-size: .95rem; }
+    .subscribe h2 { font-size: 1.4rem; }
+    footer { grid-template-columns: 1.2fr 1.1fr 1fr 1fr 1.4fr; align-items: start; }
+    footer .hashtag { grid-column: auto; font-size: 2.8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { .cards { scroll-behavior: auto; } }
+
+/* footer hashtag as an image */
+footer .hashtag .footer-hashtag { width: 100%; max-width: 180px; height: auto; margin-left: auto; }
