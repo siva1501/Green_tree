@@ -1,16 +1,17 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-/* --------------------- MOBILE (BASE) VERSION --------------------- */
+/* ================= MOBILE / BASE VERSION ================= */
 
-/* Header / Nav */
+/* header nav bar */
 .nav {
+    background-color: #FFFFFF;
     padding: 2% 10% 2% 10%;
     display: flex;
     flex-direction: column;
-    background-color: #FFFFFF;
 }
 
 .nav h2 {
@@ -19,7 +20,7 @@
     color: #354463;
 }
 
-/* Donation Section */
+/* donation */
 .donation {
     background: url('../images/donation/annie-spratt-427340-unsplash@2x.png') no-repeat;
     background-size: cover;
@@ -33,6 +34,8 @@
 }
 
 .donation content .hashtag {
+    width: 312px;
+    height: 79px;
     text-align: center;
     font: normal normal normal 2rem/2.88rem 'Flood Std', sans-serif;
     letter-spacing: 0px;
@@ -40,10 +43,12 @@
 }
 
 .donation content form {
+    background-color: #354463;
     display: flex;
     flex-direction: column;
-    padding: 5%;
-    background-color: #354463;
+    padding: 10%;
+    margin-top: 10%;
+    
 }
 
 .donation content form .your-info,
@@ -53,15 +58,15 @@
     margin: 0 0 5% 0;
 }
 
+form .payment-info h2,
+form .your-info h2 {
+    margin: 5% 0 5% 0;
+}
+
 form h2 {
     text-align: left;
     font: normal normal bold 1.38rem/1.75rem Helvetica, Arial, sans-serif;
     color: #FFFFFF;
-}
-
-form .payment-info h2,
-form .your-info h2 {
-    margin: 5% 0 5% 0;
 }
 
 form .your-info p,
@@ -150,7 +155,7 @@ form a {
     color: #C1F7D5;
 }
 
-/* Footer */
+/* footer */
 footer {
     padding: 5% 10% 5% 10%;
 }
@@ -172,11 +177,14 @@ footer content div {
 
 footer content .logo {
     font: normal normal bold 1.13rem/1.38rem Helvetica, Arial, sans-serif;
+    width: 94px;
+    height: 62px;
 }
 
 footer content .contact .p2 {
     font: normal normal 300 0.88rem/1.25rem Helvetica, Arial, sans-serif;
     letter-spacing: -0.14px;
+    width: 126px;
 }
 
 footer content .follow p,
@@ -208,28 +216,35 @@ footer content .hashtag {
     font: normal normal normal 2.5rem/2.88rem 'Flood Std', sans-serif;
 }
 
-
-/* --------------------- TABLET VERSION --------------------- */
+/* ================= TABLET VERSION ================= */
 
 @media (min-width: 600px) {
 
-    /* Header / Nav */
+    /* header nav page */
     .nav h2 {
         font: normal normal bold 1.88rem/1.88rem Helvetica, Arial, sans-serif;
     }
 
-    /* Donation Section */
+    /* donation */
     .donation content {
         align-items: center;
     }
 
     .donation content .hashtag {
-        width: 70%;
-        font: normal normal normal 4.5rem/4.75rem 'Flood Std', sans-serif;
+        text-align: center;
+        font: normal normal normal 44px/46px Flood Std;
+        letter-spacing: 0px;
+        color: #FFFFFF;
+        top: 176px;
+        left: 128px;
+        width: 512px;
+        height: 104px;
+        margin-bottom: -5%;
     }
 
     .donation content form {
         width: 100%;
+        
     }
 
     form h2 {
@@ -263,7 +278,7 @@ footer content .hashtag {
         font: normal normal 300 1rem/3.5rem Helvetica, Arial, sans-serif;
     }
 
-    /* Footer */
+    /* footer */
     footer content {
         flex-direction: row;
         flex-wrap: wrap;
@@ -274,6 +289,8 @@ footer content .hashtag {
     }
 
     footer content .logo {
+        width: 160px;
+        height: 50px;
         font: normal normal bold 1.38rem/1.75rem Helvetica, Arial, sans-serif;
     }
 
@@ -286,64 +303,122 @@ footer content .hashtag {
     }
 
     footer content .hashtag {
-        width: 30%;
+        width: 181px;
+        height: 136px;
     }
 }
 
+/* ================= DESKTOP VERSION ================= */
 
-/* --------------------- DESKTOP VERSION --------------------- */
+/* ================= DESKTOP VERSION ================= */
 
 @media (min-width: 1123px) {
 
-    /* Header / Nav */
+    /* header nav page */
     .nav h2 {
         font: normal normal bold 2.25rem/2.31rem Helvetica, Arial, sans-serif;
     }
 
-    /* Donation Section */
+    /* donation */
     .donation content {
         flex-direction: row-reverse;
         justify-content: space-between;
         flex-wrap: wrap;
+        padding: 80px 10%;
     }
 
     .donation content .hashtag {
-        width: 30%;
-        align-self: start;
+        width: 38%;
+        height: auto;
+        margin-left: 2%;
+        align-self: flex-start;
+        text-align: left;
         font: normal normal normal 4.5rem/4.75rem 'Flood Std', sans-serif;
     }
 
-    .donation content form {
-        width: 50%;
-    }
-
+    /* --- UPDATED BLUE BOX (FORM) FOR DESKTOP --- */
+    .donation content form,
     .donation .form-div {
-        padding-top: 0;
-        padding-bottom: 0;
+        width: 54%;
+        margin-top: 0;
+        padding: 64px;
     }
 
-    form h2 {
-        margin-top: 0;
+    form .your-info,
+    form .payment-info {
+        margin-bottom: 32px;
+    }
+
+    form h2,
+    form .your-info h2,
+    form .payment-info h2 {
+        margin: 0 0 24px 0;
         font: normal normal bold 1.75rem/2.25rem Helvetica, Arial, sans-serif;
     }
 
-    form input {
+    form .your-info p,
+    form .payment-info p {
+        font: normal normal normal 0.88rem/1.06rem Helvetica, Arial, sans-serif;
+        margin-bottom: 6px;
+    }
+
+    form .col {
+        margin-bottom: 24px;
+    }
+
+    form .name div {
+        width: 47%;
+    }
+
+    form .city-state-zip .city {
+        width: 46%;
+    }
+
+    form .city-state-zip .state,
+    form .city-state-zip .zip {
+        width: 23%;
+    }
+
+    form .expire-code .expire,
+    form .expire-code .cvc {
+        width: 47%;
+    }
+
+    form .month-year input {
+        width: 47%;
+    }
+
+    form input,
+    form select {
+        width: 100%;
         font: normal normal 300 1.25rem/2rem Helvetica, Arial, sans-serif;
+        border-bottom: 2px solid #C1F7D5;
+        padding-bottom: 4px;
     }
 
     form .matter {
+        margin: 10px 0 36px 0;
         font: normal normal bold 1.75rem/2.25rem Helvetica, Arial, sans-serif;
     }
 
+    form .submit-cancle {
+        flex-direction: row-reverse;
+        align-items: center;
+        justify-content: space-between;
+    }
+
     form button {
+        margin: 0;
+        padding: 14px 36px;
         font: normal normal bold 1.38rem/1.75rem Helvetica, Arial, sans-serif;
     }
 
     form a {
-        font: normal normal 300 1rem/3.5rem Helvetica, Arial, sans-serif;
+        font: normal normal 300 1rem/1.5rem Helvetica, Arial, sans-serif;
     }
+    /* --- END OF BLUE BOX UPDATES --- */
 
-    /* Footer */
+    /* footer */
     .footer {
         padding-bottom: 0;
     }
