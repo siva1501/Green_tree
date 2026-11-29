@@ -8,23 +8,26 @@ Green Trees Initiative is a platform to experiment with modern web design princi
 
 ## Repository
 
-🔗 [View the project on GitLab](https://gitlab.com/mountblue/39.3/sivashankara/green_tree/-/tree/main?ref_type=heads)
+🔗 [View the project on GitHub](https://github.com/siva1501/Green_tree)
 
 ## Setup Instructions
 
-1. **Clone the repository**
+1. **View the live site**
+   - [Click here to view the website](https://agent-6b0c516558b38c0ac82454bd--green-tree-d1h7.netlify.app/aboutus)
+
+2. **Clone the repository**
 
    ```bash
-   git clone https://gitlab.com/mountblue/39.3/sivashankara/green_tree.git green_tree_project
+   git clone https://github.com/siva1501/Green_tree.git green_tree_project
    ```
 
-2. **Enter the project folder**
+3. **Enter the project folder**
 
    ```bash
    cd green_tree_project/src
    ```
 
-3. **Launch the site**
+4. **Launch the site**
    - Open `index.html` in any web browser to start exploring.
 
 ## Project Layout
@@ -62,7 +65,7 @@ green_tree_project/
 
 ## Contribution Guide
 
-1. Fork the repository to your GitLab account.
+1. Fork the repository to your GitHub account.
 2. Create a new branch for your feature:
 
    ```bash
@@ -81,4 +84,4 @@ green_tree_project/
    git push origin feature-name
    ```
 
-5. Submit a merge request for review.
+5. Submit a pull request for review.

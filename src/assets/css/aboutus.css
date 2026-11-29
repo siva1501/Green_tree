@@ -279,17 +279,20 @@ a {
     height: auto;
     aspect-ratio: 1;
     object-fit: cover;
+    display: block;
 }
 
 .team-grid p {
+    position: relative;
+    z-index: 1;
     text-align: left;
-    width: 92%;
+    width: 100%;
     min-height: 64px;
     height: auto;
-    position: relative;
     background-color: #354463;
     color: #FFFFFF;
     font-size: 0.85rem;
+    line-height: 1.35;
     padding: 10px 12px;
     margin: -26px 0 0 0;
 }
