@@ -1201,6 +1201,8 @@ footer {
         margin-bottom: 7%;
     }
     .stories-btn {
+        width: 160px;
+        height: 48px;
         margin-top: 55px;
     }
 
@@ -1231,7 +1233,7 @@ footer {
         max-width: 1120px;
         margin-bottom: 96px;
     }
-
+    
     .what-we-do-msg p {
         font: normal normal bold 2.75rem/3.5rem Helvetica, Arial, sans-serif;
         width: 1122px;
@@ -1304,12 +1306,16 @@ footer {
     .hashtag_button h2 {
     font-size: 4.5rem;
     line-height: 4.75rem;
+    width: 437px;
+    height: 300px;
+    margin-left: -2%;
     }
 
     .take-action-btn {
         margin: 16px 0 0;
         padding: 0 32px;
         width: auto;
+        margin-top: 30px;
     }
 
     .did_you_know {
