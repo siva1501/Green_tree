@@ -1,4 +1,4 @@
-# 🌳 Green Trees Initiative
+# Green Trees Initiative
 
 A creative web project designed to showcase interactive HTML and CSS techniques.
 
@@ -27,7 +27,7 @@ Green Trees Initiative is a platform to experiment with modern web design princi
 3. **Launch the site**
    - Open `index.html` in any web browser to start exploring.
 
-## 📂 Project Layout
+## Project Layout
 
 ```
 green_tree_project/

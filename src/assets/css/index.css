@@ -7,12 +7,15 @@
 html {
     font-size: 16px;
     scroll-behavior: smooth;
+    max-width: 100%;
+    overflow-x: hidden;
 }
 
 body {
     font-family: Helvetica, Arial, sans-serif;
     color: #354463;
     background-color: #FFFFFF;
+    max-width: 100%;
     overflow-x: hidden;
 }
 
@@ -99,11 +102,11 @@ a {
 .stop-climate-change .contents {
     display: flex;
     flex: 1;
-    width: 312px;
+    width: 100%;
+    max-width: 1180px;
     flex-direction: column;
     justify-content: space-between;
     gap: 140px;
-    max-width: 1180px;
     margin: 0 auto;
 }
 
@@ -255,6 +258,7 @@ a {
     margin: 0 auto;
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 64px;
 }
 
@@ -263,13 +267,16 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: 415px;
-    width: 312px;
+    min-height: 415px;
+    height: auto;
+    width: 100%;
+    max-width: 312px;
     padding: 0 24px 32px;
 }
 
 .mission-img {
-    width: 248px;
+    width: 100%;
+    max-width: 248px;
     height: 176px;
     object-fit: cover;
     margin-top: -32px;
@@ -333,8 +340,9 @@ a {
     color: #FFFFFF;
     text-transform: uppercase;
     text-align: left;
-    width: 300px;
-    height: 192px;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
 }
 
 .take-action-btn {
@@ -354,13 +362,17 @@ a {
 .did_you_know {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 25px;
 }
 
 .insight-card {
     background-color: #FFFFFF;
-    height: 136px;
-    width: 312px;
+    min-height: 136px;
+    height: auto;
+    width: 100%;
+    max-width: 312px;
+    margin: 0 auto;
     padding: 24px;
     display: grid;
     grid-template-columns: 1fr auto;
@@ -398,7 +410,6 @@ a {
 .insight-content p {
     font: normal normal 300 0.875rem/1.25rem Helvetica, Arial, sans-serif;
     color: #354463;
-    
 }
 
 .insight-icons {
@@ -751,25 +762,27 @@ footer {
     .stop-climate-change {
         background: url('../images/home/annie-spratt-135307-unsplash2xx.png') 75% top / cover;
         min-height: 688px;
-        min-width: 768px;
+        min-width: 0;
     }
 
     .stop-climate-change .contents {
+        width: 100%;
         gap: 48px;
     }
 
     .hashtag h1 {
-    font-size: 2.75rem;
-    line-height: 2.875rem;
-    margin-left: -50%;
-    margin-top: 15%;
-}
+        font-size: 2.75rem;
+        line-height: 2.875rem;
+        margin-left: 0;
+        margin-top: 8%;
+    }
 
     .text_area {
         height: 309px;
-        width: 640px;
-        margin-left: -50%;
-        margin-bottom: 10%;
+        width: 100%;
+        max-width: 640px;
+        margin-left: 0;
+        margin-bottom: 6%;
     }
 
     .head_area {
@@ -811,7 +824,7 @@ footer {
 
     /* What We Do */
     .what-we-do {
-        height: 1400px;
+        height: auto;
         padding: 72px 8% 80px;
     }
 
@@ -826,14 +839,17 @@ footer {
     }
 
     .missions {
-        height: 280px;
-        width: 640px;
+        height: auto;
+        width: 100%;
+        max-width: 640px;
+        align-items: stretch;
         gap: 56px;
     }
 
     .mission-card {
         display: grid;
-        width: 640px;
+        width: 100%;
+        max-width: 640px;
         height: 280px;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto auto;
@@ -891,26 +907,28 @@ footer {
     }
 
     .hashtag_button h2 {
-    font-size: 2.75rem;
-    line-height: 2.875rem;
-    width: 193px;
-    height: 228px;
-    margin-left: 62px;
+        font-size: 2.75rem;
+        line-height: 2.875rem;
+        width: 193px;
+        height: 228px;
+        margin-left: 62px;
     }
+
     .take-action-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #C1F7D5;
-    border-radius: 100px;
-    height: 40px;
-    width: 152px;
-    padding: 13px 5px 14px 10px;
-    text-decoration: none;
-    font: normal normal bold 1rem/1.25rem Helvetica, Arial, sans-serif;
-    color: #354463;
-    margin-left: 62px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #C1F7D5;
+        border-radius: 100px;
+        height: 40px;
+        width: 152px;
+        padding: 13px 5px 14px 10px;
+        text-decoration: none;
+        font: normal normal bold 1rem/1.25rem Helvetica, Arial, sans-serif;
+        color: #354463;
+        margin-left: 62px;
     }
+
     .insight-first .heading {
         left: 36px;
         transform: none;
@@ -919,7 +937,9 @@ footer {
     .insight-card {
         padding: 28px 32px;
         height: 152px;
-        width: 364px;
+        width: 100%;
+        max-width: 364px;
+        margin: 0;
     }
 
     .insight-first {
@@ -1074,7 +1094,8 @@ footer {
         font-size: 1.5rem;
         line-height: 2rem;
         width: 470px;
-        height: 59px;
+        max-width: 100%;
+        height: auto;
     }
 
     .subscribe-form {
@@ -1166,15 +1187,15 @@ footer {
     }
 
     .hashtag h1 {
-    font-size: 4.5rem;
-    line-height: 4.75rem;
-    margin: 120px 0 0 48px;
-}
+        font-size: 4.5rem;
+        line-height: 4.75rem;
+        margin: 120px 0 0 48px;
+    }
 
-.footer-hashtag {
-    font-size: 2.75rem;
-    line-height: 2.875rem;
-}
+    .footer-hashtag {
+        font-size: 2.75rem;
+        line-height: 2.875rem;
+    }
 
     .text_area {
         flex: none;
@@ -1182,7 +1203,7 @@ footer {
         height: 416px;
         padding: 76px 64px 56px;
         margin: 0;
-        margin-top: 10% ;
+        margin-top: 10%;
     }
 
     .head_area {
@@ -1197,15 +1218,14 @@ footer {
 
     .matter .para2 {
         margin-left: 0;
-        margin-bottom: 0;
         margin-bottom: 7%;
     }
+
     .stories-btn {
         width: 160px;
         height: 48px;
         margin-top: 55px;
     }
-
 
     /* Take Action */
     .end {
@@ -1233,11 +1253,12 @@ footer {
         max-width: 1120px;
         margin-bottom: 96px;
     }
-    
+
     .what-we-do-msg p {
         font: normal normal bold 2.75rem/3.5rem Helvetica, Arial, sans-serif;
-        width: 1122px;
-        height: 140px;
+        width: 100%;
+        max-width: 1122px;
+        height: auto;
     }
 
     .missions {
@@ -1252,6 +1273,7 @@ footer {
 
     .mission-card {
         width: 100%;
+        max-width: none;
         height: auto;
         display: flex;
         flex-direction: column;
@@ -1304,18 +1326,17 @@ footer {
     }
 
     .hashtag_button h2 {
-    font-size: 4.5rem;
-    line-height: 4.75rem;
-    width: 437px;
-    height: 300px;
-    margin-left: -2%;
+        font-size: 4.5rem;
+        line-height: 4.75rem;
+        width: 437px;
+        height: 300px;
+        margin-left: -2%;
     }
 
     .take-action-btn {
-        margin: 16px 0 0;
+        margin: 30px 0 0;
         padding: 0 32px;
         width: auto;
-        margin-top: 30px;
     }
 
     .did_you_know {
@@ -1324,6 +1345,7 @@ footer {
 
     .insight-card {
         width: 100%;
+        max-width: none;
         height: auto;
         min-height: 184px;
         padding: 40px 56px;
@@ -1384,17 +1406,20 @@ footer {
         font-size: 1.75rem;
         line-height: 2.25rem;
     }
+
     .stories .matter_button .matter p {
         font-size: 0.875rem;
         line-height: 1rem;
     }
+
     /* Let's Take Action */
     .news-item .img_wrap img {
-    width: 576px;
-    height: 576px;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
+        width: 576px;
+        height: 576px;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
     }
+
     .lets-take-action {
         padding: 112px 0;
     }
@@ -1428,22 +1453,23 @@ footer {
 
     .news-item p {
         width: 448px;
-        height: 153px;  
+        height: 153px;
         font-size: 1.25rem;
         line-height: 2rem;
     }
+
     .news-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    height: 40px;
-    padding: 0 32px;
-    margin-top: 40px;
-    background-color: #C1F7D5;
-    border-radius: 100px;
-    text-decoration: none;
-    font: normal normal bold 1rem/1.25rem Helvetica, Arial, sans-serif;
-    color: #354463;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 40px;
+        padding: 0 32px;
+        margin-top: 40px;
+        background-color: #C1F7D5;
+        border-radius: 100px;
+        text-decoration: none;
+        font: normal normal bold 1rem/1.25rem Helvetica, Arial, sans-serif;
+        color: #354463;
     }
 
     /* Subscribe */
