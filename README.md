@@ -12,8 +12,8 @@ Green Trees Initiative is a platform to experiment with modern web design princi
 
 ## Setup Instructions
 
-1. **View the live site**
-   - [Click here to view the website](https://agent-6b0c516558b38c0ac82454bd--green-tree-d1h7.netlify.app/aboutus)
+1. **Netlify Link**
+   - [Click here to view the website](https://agent-6b0c516558b38c0ac82454bd--green-tree-d1h7.netlify.app/)
 
 2. **Clone the repository**
 
@@ -30,7 +30,7 @@ Green Trees Initiative is a platform to experiment with modern web design princi
 4. **Launch the site**
    - Open `index.html` in any web browser to start exploring.
 
-## Project Layout
+##  Project Layout
 
 ```
 green_tree_project/
