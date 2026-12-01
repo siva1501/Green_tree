@@ -55,7 +55,6 @@ body {
     display: flex;
     flex-direction: column;
     padding: 10%;
-    margin-top: 10%;
 }
 
 .donation content form .your-info,
@@ -251,7 +250,9 @@ footer content .hashtag {
     }
 
     .donation content form {
-        width: 100%;
+    width: 640px;
+    height: 1016px;
+    margin-top: 10%;
     }
 
     form h2 {
